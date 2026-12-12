@@ -1,0 +1,47 @@
+{
+  "pins": {
+    "nilla": {
+      "type": "GitRelease",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nilla-nix",
+        "repo": "nilla"
+      },
+      "pre_releases": true,
+      "version_upper_bound": null,
+      "release_prefix": null,
+      "submodules": false,
+      "version": "v0.0.0-alpha.17",
+      "revision": "cf04f39bf6249a35b7964098c9c55104bfb43923",
+      "url": "https://api.github.com/repos/nilla-nix/nilla/tarball/refs/tags/v0.0.0-alpha.17",
+      "hash": "sha256-H9Shp8A55U2kqy+zy+GaHmG379DjPrV33JXBq8Pi2vc="
+    },
+    "nixpkgs": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nixos",
+        "repo": "nixpkgs"
+      },
+      "branch": "nixpkgs-unstable",
+      "submodules": false,
+      "revision": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+      "url": "https://github.com/nixos/nixpkgs/archive/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0.tar.gz",
+      "hash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY="
+    },
+    "tack": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "re1n0",
+        "repo": "tack"
+      },
+      "branch": "nilla",
+      "submodules": false,
+      "revision": "65a6105d02f3b15ed37b62b309fdaf58ff11ab26",
+      "url": "https://github.com/re1n0/tack/archive/65a6105d02f3b15ed37b62b309fdaf58ff11ab26.tar.gz",
+      "hash": "sha256-mxizKgKOPXv55KhZn3GmxcXl/rwB8iU7KqY0mrL9Cy0="
+    }
+  },
+  "version": 8
+}
